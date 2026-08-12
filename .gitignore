@@ -43,3 +43,6 @@ data/
 
 # OCR / ML model files
 models/
+
+# Qdrant local database
+qdrant_data/
